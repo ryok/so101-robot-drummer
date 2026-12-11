@@ -55,7 +55,7 @@ SO-101 アーム（LeRobot）が、曲に合わせて2つの打楽器（おも�
 | `scripts/offline_lang_check.py` / `scripts/smolvla_latency.py` | SmolVLA の指示文の効き方と推論時間の確認 |
 | `scripts/mic_check.py` / `scripts/camera_probe.py` | マイクとカメラの確認 |
 | `song/build_song.py` / `song/score.txt` | 曲の音符（和音・ベース・ベル・ハイハット）を Live に打ち込む / ロボットの楽譜 |
-| `video/build_video.py` | 提出動画の編集（ffmpeg） |
+| `video/build_video.py` | 演奏動画の編集（ffmpeg） |
 | `video/mask_takes.py` | 撮った映像の、台と腕が動く範囲より外側にモザイクをかける（手持ちで動くカメラを天板の特徴点で追う） |
 | `video/diagram/` | しくみの図（Excalidraw） |
 | `refs/` | 学習時の正面と手首カメラの基準画像、演奏の日の手首カメラ画像 |

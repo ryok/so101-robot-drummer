@@ -1,4 +1,4 @@
-"""提出動画の下書きを ffmpeg で組み立てる（構成表は LIFE の ideas/2026-10/20261025-pai-final-video-plan.md）。
+"""演奏動画を ffmpeg で組み立てる。
 スマホの3テイクを小節の頭で切り替え、音は IMG_0344 を通しで使う（3本とも曲・譜面・テンポが同じなので1回の演奏に見える）。
 字幕は PIL で PNG にして overlay する（この ffmpeg には drawtext が無い）。位置情報は -map_metadata -1 で消す。
 使い方: python video/build_video.py [--src ~/Downloads] [--masked outputs/video/masked] [--out outputs/video/draft.mp4]
